@@ -25,7 +25,7 @@ Last updated: 2026-11-30.
   4. `creator-studio.html` — TrueID In-Trend, 2020.
   5. `service-blueprint.html` — TrueID In-Trend, 2019 (title "Where did my reward go?" — kept on purpose).
 - A "More recent work / Coming soon" card holds space for smartpatient (2022–2026) and Redcare (2026–now).
-- `style.css` — single stylesheet. **After any CSS change, bump the `?v=` query** in `index.html` and every `work/*.html` (currently `v=2.4`) so browsers fetch the new file.
+- `style.css` — single stylesheet. **After any CSS change, bump the `?v=` query** in `index.html` and every `work/*.html` (currently `v=2.5`) so browsers fetch the new file.
 - `img/` — exports. Prefix per project (`ditto-`, `ab-`, `teleops-`, `intrend-`, `blueprint`). Use 2x exports from Figma; never blurry screenshots.
 
 ## Visual direction (Iteration 2: toned-down brutalism)
@@ -51,7 +51,7 @@ Last updated: 2026-11-30.
 
 - Experience (newest first): DPS × SAP Interaction Designer (2026, Ditto) · Redcare Pharmacy / Shop Apotheke Product Designer (2026–now) · smartpatient GmbH Product Designer (2022–2026) · DPS Interaction Designer (2022, Accident Busters) · AI & Robotics Ventures UX Designer & Researcher (2021–2022) · Fluxus / TrueID In-Trend UX/UI (2019–2021) · Indy Dish UX/UI (2018–2019).
 - Languages: English, Thai, German B1–B2 (not working level — don't overstate).
-- Tools listed: Figma, FigJam, Figma Make · Maze, Hotjar, Google Analytics · HTML & CSS, React, Claude Code · Miro, Jira, Confluence, Notion, GitHub. (Removed on purpose: SAP UI5, Lovable, v0, Cursor.)
+- Tools listed (3 plain-text groups, no boxed tags): Design & prototyping: Figma, FigJam, Figma Make · Research & data: Maze, Hotjar, Google Analytics, Intercom, FullStory · Code & AI: React, HTML & CSS, Claude Code. Languages sit on one line below. (Removed on purpose: SAP UI5, Lovable, v0, Cursor, and the Teamwork group Miro/Jira/Confluence/Notion/GitHub, since everyone uses them.)
 - LinkedIn: https://www.linkedin.com/in/sinelalita
 
 ## Source material (may become inaccessible)
