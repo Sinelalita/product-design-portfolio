@@ -17,7 +17,7 @@ Last updated: 2026-11-30.
 
 ## Files
 
-- `index.html` — home: hero, 01 Selected work (cards), 02 About (+ "What I bring" 9-capability map, toolbelt, quote), 03 Experience, contact.
+- `index.html` — home: hero, 01 Selected work (cards), 02 About (+ "What I bring": 3 cards — strategy backed by research, untangling work across teams, AI products prototyped in code — then toolbelt, quote), 03 Experience, contact.
 - `work/*.html` — case studies:
   1. `ditto.html` — Digital Product School × SAP, 2026 (batch 27 "Flowtomatic"). Latest role, case 01.
   2. `accident-busters.html` — DPS × BMW, AISIN, LSBG, 2022. Sole designer.
