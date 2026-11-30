@@ -8,7 +8,7 @@ Last updated: 2026-11-30.
 
 ## What this is
 
-- Personal portfolio of **Lalita Mahaisiriyodom**, product designer in Munich, open to product design roles.
+- Personal portfolio of **Lalita Mahaisiriyodom**, product designer in Munich, open to senior product design roles (leaning toward strategy / business design).
 - Live: https://sinelalita.github.io/product-design-portfolio/
 - Repo: `Sinelalita/product-design-portfolio` (personal GitHub, branch `main`).
 - Plain HTML + CSS, no build step. Push to `main` → GitHub Pages redeploys in ~1 min.
