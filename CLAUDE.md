@@ -67,7 +67,7 @@ Last updated: 2026-11-30.
    - Each case study opens with "what this shows about me", then numbers/outcome first.
    - A "judgment" story (pushing back / saying no based on research).
    - Leadership beyond her own projects.
-3. A questionnaire covering these lived in a Claude Doc on her old account; her answers should be pasted into a new session to be rewritten into site copy.
+3. Her answers to a questionnaire covering all of this are in `private/Portfolio Questionnaire.md` (git-ignored, local only, never commit or publish it). Partly filled as of 2026-11-30; rewrite her answers into site copy in her voice.
 
 ## How to work with Lalita
 
