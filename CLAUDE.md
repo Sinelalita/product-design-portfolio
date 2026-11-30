@@ -69,6 +69,12 @@ Last updated: 2026-11-30.
    - Leadership beyond her own projects.
 3. Her answers to a questionnaire covering all of this are in `private/Portfolio Questionnaire.md` (git-ignored, local only, never commit or publish it). Partly filled as of 2026-11-30; rewrite her answers into site copy in her voice.
 
+## Private context (git-ignored `private/`, local only)
+
+- `private/chat-history/` — readable copies of past Claude chats on this project. Read `2026-11-29 Win's portfolio review + questionnaire.md` for the full analysis of the senior designer's portfolio and what to apply here; `2026-11-25 Building the portfolio site.md` for every design and copy decision.
+- `private/claude-artifacts/` — offline copies of Claude canvases and docs (Ditto logo, storyboard, demo script, DPS shirt).
+- Never commit, push or publish anything from `private/`.
+
 ## How to work with Lalita
 
 - Show visual options in Figma before building; she reviews via Figma comments.
