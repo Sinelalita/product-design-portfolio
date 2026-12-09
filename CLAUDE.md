@@ -49,7 +49,8 @@ Last updated: 2026-11-30.
 
 ## Facts to keep straight
 
-- Experience (newest first): DPS × SAP Interaction Designer (2026, Ditto) · Redcare Pharmacy / Shop Apotheke Product Designer (2026–now) · smartpatient GmbH Product Designer (2022–2026) · DPS Interaction Designer (2022, Accident Busters) · AI & Robotics Ventures UX Designer & Researcher (2021–2022) · Fluxus / TrueID In-Trend UX/UI (2019–2021) · Indy Dish UX/UI (2018–2019).
+- Current role: Product Designer at Redcare Pharmacy (hero "Currently" line). DPS × SAP ended in 2026.
+- Experience (newest first): Redcare Pharmacy / Shop Apotheke Product Designer (2026–now) · DPS × SAP Interaction Designer (2026, Ditto) · smartpatient GmbH Product Designer (2022–2026) · DPS Interaction Designer (2022, Accident Busters) · AI & Robotics Ventures UX Designer & Researcher (2021–2022) · Fluxus / TrueID In-Trend UX/UI (2019–2021) · Indy Dish UX/UI (2018–2019).
 - Languages: English, Thai, German B1–B2 (not working level — don't overstate).
 - Tools listed (3 plain-text groups, no boxed tags): Design & prototyping: Figma, FigJam, Figma Make · Research & data: Maze, Hotjar, Google Analytics, Intercom, FullStory · Code & AI: React, HTML & CSS, Claude Code. Languages sit on one line below. (Removed on purpose: SAP UI5, Lovable, v0, Cursor, and the Teamwork group Miro/Jira/Confluence/Notion/GitHub, since everyone uses them.)
 - LinkedIn: https://www.linkedin.com/in/sinelalita
